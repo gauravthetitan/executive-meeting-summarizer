@@ -73,5 +73,5 @@ Support
 
 ## Screenshot
 
-UI is ready. To view the app, run Streamlit and open http://localhost:8501. (Add a screenshot here after launching the app.)
+UI is ready. To view the app, run Streamlit and open http://localhost:8501. 
 
