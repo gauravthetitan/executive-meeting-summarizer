@@ -1,0 +1,21 @@
+Claude Code Agent, Phase 3 is complete (output formatting, exporters, email). Now proceed with **Phase 4: Web UI with Streamlit**.
+
+## Objective
+Build an interactive web interface using Streamlit that allows users to:
+- Upload meeting transcripts (text files) or audio files
+- Configure LLM settings (model, temperature)
+- Generate summaries with a single click
+- View results (summary, decisions, action items, sentiment)
+- Download summaries in multiple formats (Markdown, JSON, HTML)
+- Optionally send via email (if credentials configured)
+
+## Design Requirements
+- **Two-column layout**: Input controls on the left, output display on the right
+- **Sidebar**: Configuration options (model selection, temperature)
+- **Real-time feedback**: Show progress spinner during processing
+- **Responsive**: Works on desktop and tablet
+- **Clean styling**: Use custom CSS for professional look
+
+## Task 1: Create `src/web/ui.py` – Main Streamlit App
+
+Implement a complete Streamlit application with the features and code provided to the user.

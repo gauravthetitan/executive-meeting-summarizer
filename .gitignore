@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment files
+.env
+.env.local
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Logs and data
+logs/
+data/raw/
+
+# OS
+.DS_Store
+Thumbs.db
+venv/
+**pycache**/
+*.pyc
+.env
+data/raw/*
+data/processed/*
+data/summaries/*
+logs/*.log
+.DS_Store
+*.db
+*.sqlite

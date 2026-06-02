@@ -1,0 +1,20 @@
+ollama>=0.1.6
+openai-whisper
+streamlit>=1.35.0          # Much newer than 1.28.1
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+aiohttp>=3.9.0
+python-dotenv
+spacy
+nltk
+pydub
+librosa
+sqlalchemy
+celery
+redis
+click
+rich
+tqdm
+requests
+python-multipart
+pydantic>=2.5.0

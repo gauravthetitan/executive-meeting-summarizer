@@ -1,0 +1,5 @@
+# Executive Meeting Summarizer — docker-compose (placeholder)
+# Services will be added in later phases (api, ui, ollama, redis, worker, ...).
+version: "3.9"
+
+services: {}
